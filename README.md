@@ -10,7 +10,7 @@ An AI agent that searches, answers and acts on personal injury records. It turns
 | --- | --- | --- |
 | 1. Semantic Notes Search | LLM extraction turns messy notes into validated fields; hybrid search combines field filters with embeddings and a measured score threshold | ✅ Done |
 | 2. Ask My Notes | RAG over long notes in PostgreSQL + pgvector; grounded answers with word-for-word verified citations; streamed answers, not-found refusals and input safety checks | ✅ Done |
-| 3. Advanced RAG Lab | Eval harness on a golden dataset; BM25 + vector hybrid search with fusion, reranking, query rewriting and an LLM faithfulness judge | 🚧 Next |
+| 3. Advanced RAG Lab | Eval harness on a golden dataset; BM25 + vector hybrid search with fusion, reranking, query rewriting and an LLM faithfulness judge | 🚧 In progress |
 | 4. AI Assistant With Tools | Tool-calling agent loop with memory, guarded text-to-SQL, human approval for writes, a validator and repair loop, and prompt-injection tests | Planned |
 | 5. Production RAG System | RabbitMQ queue with retries and dead-letter queue, idempotent ingestion, OpenTelemetry tracing, semantic cache, authentication and evals in CI | Planned |
 
