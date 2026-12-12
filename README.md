@@ -21,7 +21,7 @@ An AI agent over personal injury notes and medical records. It searches, answers
 | [1. Semantic notes search](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p1-semantic-search) | LLM extraction into validated fields, hybrid search with a measured threshold |
 | [2. Ask my notes](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p2-ask-notes) | RAG on PostgreSQL + pgvector, verified citations, refusals, input safety checks |
 | [3. RAG evals lab](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p3-rag-evals) | Golden dataset, BM25 + vector fusion, reranking, LLM faithfulness judge |
-| [4. Tool-using agent](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p4-assistant) | Tool loop with memory, guarded text-to-SQL, human approval, prompt-injection tests, layered emergency check |
+| [4. Tool-using agent](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p4-agent) | Tool loop with memory, guarded text-to-SQL, human approval, prompt-injection tests, layered emergency check |
 
 **Next:** production RAG with a queue, retries, tracing, semantic cache and evals in CI.
 
