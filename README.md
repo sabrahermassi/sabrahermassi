@@ -4,26 +4,20 @@ Senior full-stack and backend engineer (10+ years, Node.js and Python), now also
 
 **Open to:** Senior Software Engineer · Backend · Full Stack · AI / LLM Engineer · [LinkedIn](https://www.linkedin.com/in/sabra-hermassi/) · sabra.herm@gmail.com
 
-## 🩹 [Injury Journal AI Agent](https://github.com/sabrahermassi/injury-journal-ai-agent)
+## 🩹 [MSK Query AI](https://github.com/sabrahermassi/msk-injury-clinic-ai-agent)
 
-An AI agent over personal injury notes and medical records. It searches, answers with word-for-word verified quotes, refuses when the notes don't say, and acts through tools, with your approval for every change. Every design choice is picked by measurement, not by guessing.
-
-**▶ [Live demo: compare search configurations question by question](https://ai-injury-journal-rag-evals.streamlit.app)**
+An agentic RAG app for clinicians: pick a patient, ask about their medical PDFs, and get an answer with the document, page and quote, or a refusal when the records don't say. Runs on local models with synthetic patients.
 
 | Measured | Result |
 | --- | --- |
-| Answers correct with a verified quote | 15 of 20 |
-| Unanswerable questions refused | 8 of 8 |
-| Emergency messages caught (crisis + medical) | 60 of 60, with 0 of 22 normal messages flagged |
+| Answer accuracy, on 50 repeated questions | 60% → 92% |
+| Citation accuracy, on the same questions | 58% → 92% |
+| Search Hit@5, with reranking (64 questions) | 80% → 84% |
+| Cross-patient leaks | 0 |
+| Unanswerable questions refused | 5 of 5 |
+| Golden questions | 200+ |
 
-| Built so far | What it adds |
-| --- | --- |
-| [1. Semantic notes search](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p1-semantic-search) | LLM extraction into validated fields, hybrid search with a measured threshold |
-| [2. Ask my notes](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p2-ask-notes) | RAG on PostgreSQL + pgvector, verified citations, refusals, input safety checks |
-| [3. RAG evals lab](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p3-rag-evals) | Golden dataset, BM25 + vector fusion, reranking, LLM faithfulness judge |
-| [4. Tool-using agent](https://github.com/sabrahermassi/injury-journal-ai-agent/tree/p4-agent) | Tool loop with memory, guarded text-to-SQL, human approval, prompt-injection tests, layered emergency check |
-
-**Next:** production RAG with a queue, retries, tracing, semantic cache and evals in CI.
+**Next:** a live demo and better answers across many documents.
 
 **Stack:** Python (FastAPI, Pydantic) · TypeScript (Express, Zod, React) · PostgreSQL + pgvector · Ollama · Docker · GitHub Actions
 
