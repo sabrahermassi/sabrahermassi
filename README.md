@@ -17,7 +17,7 @@ An agentic RAG app for clinicians: pick a patient, ask about their medical PDFs,
 | Unanswerable questions refused | 5 of 5 |
 | Golden questions | 200+ |
 
-**Next:** a live demo and better answers across many documents.
+**Demo: Clinic app (synthetic patients)** [Watch the MSK Query AI demo](https://github.com/user-attachments/assets/0e31d3eb-7033-4661-b2dc-09121068ea9f)
 
 **Stack:** Python (FastAPI, Pydantic) · TypeScript (Express, Zod, React) · PostgreSQL + pgvector · Ollama · Docker · GitHub Actions
 
